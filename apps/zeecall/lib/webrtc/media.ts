@@ -10,7 +10,7 @@ export const SCREEN_MAX = { width: 3840, height: 2160 };
 /**
  * 4K High-Frame Screen Sharing Engine.
  * Optimized for developer code reviews and video agency color/pacing reviews
- * with native display resolution (up to 4K) and crisp system audio pass-through.
+ * with native display resolution (up to 4K).
  *
  * Only the frame rate is constrained at capture: a width/height target makes Chrome scale the capture to that
  * box, so a 1080p screen (most Windows monitors) was upscaled to 3840x2160 and encoded at four times its pixels,

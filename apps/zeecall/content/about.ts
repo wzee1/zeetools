@@ -19,7 +19,7 @@ export const about: ToolAboutContent = {
     },
     {
       title: "Screen share and files",
-      body: "Share your screen with system audio, up to 4K at 60 fps where your browser and hardware allow. Drop a file into the call to send it directly to the other person.",
+      body: "Share your screen at up to 4K and 60 fps where your browser and hardware allow. Drop a file into the call to send it directly to the other person.",
     },
     {
       title: "No account",
@@ -37,7 +37,7 @@ export const about: ToolAboutContent = {
     },
     {
       q: "Can I share my screen or send files?",
-      a: "Yes. Screen sharing includes system audio and goes up to 4K at 60 fps where your browser and hardware allow it. Files are sent directly to the other person over a WebRTC data channel, in 64 KB chunks.",
+      a: "Yes. Screen sharing goes up to 4K at 60 fps where your browser and hardware allow it. Files are sent directly to the other person over a WebRTC data channel, in 64 KB chunks.",
     },
     {
       q: "Is it free, and do I need to install anything?",
@@ -62,7 +62,7 @@ export const toolJsonLd = buildToolJsonLd({
   featureList: [
     "Browser-to-browser video calls over WebRTC",
     "Audio and video encrypted in transit, no media server",
-    "Screen sharing with system audio, up to 4K at 60 fps where supported",
+    "Screen sharing up to 4K at 60 fps where supported",
     "File transfer over a WebRTC data channel",
     "Shared notes with Markdown export",
     "No account or install",
