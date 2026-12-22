@@ -6,7 +6,7 @@ Video calls, screen sharing and file transfer straight between browsers, with no
 
 - **No accounts.** Start a room in one click and share its link.
 - **Peer to peer.** Audio, video and files travel directly between the participants' browsers over WebRTC (DTLS-SRTP and SCTP). No media or file passes through a server.
-- **Screen sharing** with system audio, up to 4K at 60 fps where the browser and the hardware allow it.
+- **Screen sharing** up to 4K at 60 fps where the browser and the hardware allow it.
 - **File drop.** Files are sent over a WebRTC data channel in 64 KB chunks.
 - **Shared scratchpad** that syncs over the data channel, with a Markdown export.
 - **Keyboard controls.** `M` mic, `V` camera, `S` screen share, `Space` push to talk, `F` fullscreen, `Ctrl/Cmd + C` copy the invite, `Ctrl/Cmd + D` file drop, `Esc` leave.

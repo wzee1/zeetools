@@ -23,7 +23,7 @@ const FEATURES = [
   {
     icon: Monitor,
     title: "4K 60fps Screen Share",
-    body: "Native 3840x2160 display constraints with uncompressed system audio pass-through for code & video reviews.",
+    body: "Native 3840x2160 display constraints for code & video reviews.",
   },
   {
     icon: ZapIcon,
